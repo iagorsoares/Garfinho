@@ -3936,8 +3936,8 @@ body.ab-novo .tb-dot{display:block}
    aberta e se existe uma mais nova no GitHub, e o estado da nuvem.
    A cada publicação, aumentar APP_VERSION e pôr a entrada no topo de APP_HIST.
    ============================================================ */
-const APP_VERSION='2026.12.08.3',APP_DATA='08/12/2026';
-const APP_HIST=[{"v": "2026.12.08.3", "d": "08/12/2026", "i": ["Lugares: postagem aparece inteira, sem cortar", "Vídeos ainda não guardados tocam na hora, direto do Instagram"]}, {"v": "2026.12.08.2", "d": "08/12/2026", "i": ["Lugares: posts deslizam para o lado no cartão e os vídeos tocam sozinhos, sem som (toque para ligar o som)", "Detalhe do lugar sem a foto de capa no topo"]}, {"v": "2026.12.08.1", "d": "08/12/2026", "i": ["Lugares em feed: cada lugar em um cartão com o logo no centro, a foto do post e embaixo status, endereço, dica e ações"]}, {"v": "2026.11.20.3", "d": "20/11/2026", "i": ["Foto do 1º post do Instagram vira a capa do lugar (Início, Lugares e Detalhe), buscada sozinha em segundo plano", "Mapa com pinos em etiqueta, Ranking com o nº 1 em destaque e Diário com o resumo do mês, no estilo novo"]}, {"v": "2026.11.20.2", "d": "20/11/2026", "i": ["Início: cards do Quero ir com largura fixa (nomes compridos não esticam mais o card)"]}, {"v": "2026.11.20.1", "d": "20/11/2026", "i": ["Novo visual (Opção 2, Curadoria): fundo branco, Início com busca, categorias, carrossel do Quero ir e sorteio, Lugares em lista com fotos"]}, {"v": "2026.11.08.2", "d": "08/11/2026", "i": ["Detalhe do lugar: fechar à direita e editar à esquerda"]}, {"v": "2026.11.08.1", "d": "08/11/2026", "i": ["Ver rota: escolha entre Google Maps e Waze"]}, {"v": "2026.10.24.1", "d": "24/10/2026", "i": ["Ícone do app vermelho com o símbolo branco"]}, {"v": "2026.10.23.1", "d": "23/10/2026", "i": ["Botão de editar menor, no canto do detalhe", "\"Já fomos\" abre só data, nota, fotos e dica", "Adicionar foto e editar a visita direto no detalhe"]}, {"v": "2026.10.17.6", "d": "17/10/2026", "i": ["Duelo com os dois lugares lado a lado e a foto em pé, recortada em volta do prato"]}, {"v": "2026.10.17.5", "d": "17/10/2026", "i": ["Duelo: nome do restaurante em destaque sobre cada foto"]}, {"v": "2026.10.17.4", "d": "17/10/2026", "i": ["Nota de cada um: Débora e Iago avaliam separado e o lugar mostra a média", "Aviso de avaliação pendente ao abrir o app quando o outro marca um lugar como visitado"]}, {"v": "2026.10.17.3", "d": "17/10/2026", "i": ["Botão de troféu no topo do Diário abre o duelo \"Qual gostou mais?\""]}, {"v": "2026.10.17.2", "d": "17/10/2026", "i": ["Painel Sobre ao tocar no logo: quem usa o celular, versão e atualização", "Aviso quando houver versão nova"]}, {"v": "2026.10.17.1", "d": "17/10/2026", "i": ["Duelo \"Qual gostou mais?\" na aba Ranking", "Ranking da Débora, do Iago e do casal"]}, {"v": "2026.10.14", "d": "14/10/2026", "i": ["Mapa respeita os filtros da aba Lugares", "Botão de filtros flutuante no mapa", "Ponto azul destacando onde você está"]}, {"v": "2026.10.11.2", "d": "11/10/2026", "i": ["Início com topo vermelho e \"Que tal hoje?\"", "Botão + no centro do menu", "Últimas visitas em cartões deslizantes"]}, {"v": "2026.10.11.1", "d": "11/10/2026", "i": ["Posts do Instagram aparecem prontos, sem pulos", "Legenda dos posts escondida, com Ver legenda", "Abertura e listas mais rápidas"]}];
+const APP_VERSION='2026.12.08.4',APP_DATA='08/12/2026';
+const APP_HIST=[{"v": "2026.12.08.4", "d": "08/12/2026", "i": ["Lugares e capas: troca as fotos de post que vieram recortadas pela foto inteira (com a Worker v7)"]}, {"v": "2026.12.08.3", "d": "08/12/2026", "i": ["Lugares: postagem aparece inteira, sem cortar", "Vídeos ainda não guardados tocam na hora, direto do Instagram"]}, {"v": "2026.12.08.2", "d": "08/12/2026", "i": ["Lugares: posts deslizam para o lado no cartão e os vídeos tocam sozinhos, sem som (toque para ligar o som)", "Detalhe do lugar sem a foto de capa no topo"]}, {"v": "2026.12.08.1", "d": "08/12/2026", "i": ["Lugares em feed: cada lugar em um cartão com o logo no centro, a foto do post e embaixo status, endereço, dica e ações"]}, {"v": "2026.11.20.3", "d": "20/11/2026", "i": ["Foto do 1º post do Instagram vira a capa do lugar (Início, Lugares e Detalhe), buscada sozinha em segundo plano", "Mapa com pinos em etiqueta, Ranking com o nº 1 em destaque e Diário com o resumo do mês, no estilo novo"]}, {"v": "2026.11.20.2", "d": "20/11/2026", "i": ["Início: cards do Quero ir com largura fixa (nomes compridos não esticam mais o card)"]}, {"v": "2026.11.20.1", "d": "20/11/2026", "i": ["Novo visual (Opção 2, Curadoria): fundo branco, Início com busca, categorias, carrossel do Quero ir e sorteio, Lugares em lista com fotos"]}, {"v": "2026.11.08.2", "d": "08/11/2026", "i": ["Detalhe do lugar: fechar à direita e editar à esquerda"]}, {"v": "2026.11.08.1", "d": "08/11/2026", "i": ["Ver rota: escolha entre Google Maps e Waze"]}, {"v": "2026.10.24.1", "d": "24/10/2026", "i": ["Ícone do app vermelho com o símbolo branco"]}, {"v": "2026.10.23.1", "d": "23/10/2026", "i": ["Botão de editar menor, no canto do detalhe", "\"Já fomos\" abre só data, nota, fotos e dica", "Adicionar foto e editar a visita direto no detalhe"]}, {"v": "2026.10.17.6", "d": "17/10/2026", "i": ["Duelo com os dois lugares lado a lado e a foto em pé, recortada em volta do prato"]}, {"v": "2026.10.17.5", "d": "17/10/2026", "i": ["Duelo: nome do restaurante em destaque sobre cada foto"]}, {"v": "2026.10.17.4", "d": "17/10/2026", "i": ["Nota de cada um: Débora e Iago avaliam separado e o lugar mostra a média", "Aviso de avaliação pendente ao abrir o app quando o outro marca um lugar como visitado"]}, {"v": "2026.10.17.3", "d": "17/10/2026", "i": ["Botão de troféu no topo do Diário abre o duelo \"Qual gostou mais?\""]}, {"v": "2026.10.17.2", "d": "17/10/2026", "i": ["Painel Sobre ao tocar no logo: quem usa o celular, versão e atualização", "Aviso quando houver versão nova"]}, {"v": "2026.10.17.1", "d": "17/10/2026", "i": ["Duelo \"Qual gostou mais?\" na aba Ranking", "Ranking da Débora, do Iago e do casal"]}, {"v": "2026.10.14", "d": "14/10/2026", "i": ["Mapa respeita os filtros da aba Lugares", "Botão de filtros flutuante no mapa", "Ponto azul destacando onde você está"]}, {"v": "2026.10.11.2", "d": "11/10/2026", "i": ["Início com topo vermelho e \"Que tal hoje?\"", "Botão + no centro do menu", "Últimas visitas em cartões deslizantes"]}, {"v": "2026.10.11.1", "d": "11/10/2026", "i": ["Posts do Instagram aparecem prontos, sem pulos", "Legenda dos posts escondida, com Ver legenda", "Abertura e listas mais rápidas"]}];
 (function(){
 const LS='garfinho_jogador',NOME={d:'Débora',i:'Iago'};
 let remota=null,verif=false,ultima=0,histR=null,todas=false;
@@ -5224,13 +5224,15 @@ if(typeof _fs==='function')window._fbSave=function(){
   lembra();
   return _fs.apply(this,arguments);
 };
+let semV7=false;
 function falta(){
   for(const p of todos()){
     for(const u of (p.posts||[])){
       const c=cod(u);if(!c)continue;
       const m=(p.midia||{})[c];
-      if(!m&&pode(c))return[p,u,c,false];
-      if(m&&m.isv&&!m.vid&&pode('v:'+c))return[p,u,c,true];
+      if(!m&&pode(c))return[p,u,c,'novo'];
+      if(m&&m.isv&&!m.vid&&pode('v:'+c))return[p,u,c,'video'];
+      if(m&&!m.r&&!semV7&&pode('r:'+c))return[p,u,c,'foto'];
     }
   }
   return null;
@@ -5251,29 +5253,33 @@ async function midiaJob(){
   try{
     for(let volta=0;volta<25;volta++){
       const f=falta();if(!f)break;
-      const[p,u,c,soVideo]=f;
+      const[p,u,c,tipo]=f;
+      const velho=(p.midia&&p.midia[c])||null;
       let d;
       try{const r=await fetch(WK+'/post?url='+encodeURIComponent(u));d=await r.json();}
       catch(e){parado=true;break;}
       if(!d||!(d.v>=6)){parado=true;break;} /* Worker ainda não é a v6 */
-      if(!d.ok||!d.image){anota(soVideo?'v:'+c:c);continue;}
-      let foto=(p.midia&&p.midia[c]&&p.midia[c].img)||null;
-      if(!foto){
+      if(tipo==='foto'&&!(d.v>=7)){semV7=true;continue;} /* trocar a foto recortada só com a v7 */
+      if(!d.ok||!d.image){anota(tipo==='novo'?c:(tipo==='video'?'v:':'r:')+c);continue;}
+      const inteira=d.v>=7&&d.full;
+      let foto=velho&&velho.img||null;
+      if(!foto||(tipo==='foto'&&inteira)||(tipo==='video'&&inteira&&!velho.r)){
         let arq=null;
         try{const r=await fetch(WK+'/img?url='+encodeURIComponent(d.image));if(r.ok){const b=await r.blob();if(b.type.startsWith('image/'))arq=new File([b],'post.jpg',{type:b.type});}}catch(e){}
-        if(!arq){anota(c);continue;}
-        try{foto=await uploadToCloudinary(arq);}catch(e){parado=true;break;}
+        if(arq){try{foto=await uploadToCloudinary(arq)||foto;}catch(e){parado=true;break;}}
         if(!foto){anota(c);continue;}
-      }
-      let vid=null;
-      if(d.video){vid=await subirVideo(d.video);if(!vid)anota('v:'+c);}
-      else if(d.is_video)anota('v:'+c);
+      }else if(tipo==='foto'){anota('r:'+c);continue;} /* o Instagram só deu a recortada: tenta de novo depois */
+      let vid=velho&&velho.vid||'';
+      if(!vid&&d.video){vid=await subirVideo(d.video)||'';if(!vid)anota('v:'+c);}
+      else if(!vid&&d.is_video)anota('v:'+c);
       const cur=todos().find(x=>x.id===p.id);if(!cur)continue;
-      cur.midia=Object.assign({},cur.midia||{},{[c]:{img:foto,isv:!!(d.is_video||vid),vid:vid||''}});
-      if(!cur.cover&&(cur.posts||[]).map(cod)[0]===c)cur.cover=foto;
+      const ent={img:foto,isv:!!(d.is_video||vid),vid};
+      if(inteira||(velho&&velho.r))ent.r=2;
+      cur.midia=Object.assign({},cur.midia||{},{[c]:ent});
+      if((cur.posts||[]).map(cod)[0]===c&&(!cur.cover||ent.r))cur.cover=foto;
       guardada[cur.id]=cur.midia;
       if(!(window._fbSave&&window._fbSave())){parado=true;break;}
-      try{if(document.body.dataset.view==='lugares'&&typeof renderPlacesGrid==='function'&&!document.querySelector('.gf-v .tocando, .gf-sl.tocando'))renderPlacesGrid();}catch(e){}
+      try{if(document.body.dataset.view==='lugares'&&typeof renderPlacesGrid==='function'&&!document.querySelector('.gf-sl.tocando'))renderPlacesGrid();}catch(e){}
       await new Promise(r=>setTimeout(r,1200));
     }
   }finally{rodando=false;}
